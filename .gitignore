@@ -1,0 +1,14 @@
+.DS_Store
+*.o
+*.out
+so_long
+Vagabondje
+maps_test.sh
+showresults.sh
+testresults/*
+testresults
+MLX42.supp
+maptest.sh
+.vscode
+.vscode/*
+normcheck.sh
